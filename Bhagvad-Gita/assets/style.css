@@ -1,0 +1,53 @@
+
+:root {
+    --main-bg: hsl(48deg 33.33% 97.06% / 80%);
+    --dark-text: #333;
+    --btn-color: #c96442;
+}
+
+a {
+    color: var(--dark-text) !important;
+    text-decoration: none;
+}
+
+.nav-link {
+    font-size: 18px;
+}
+
+
+.bg-body-tertiary {
+    background-color: var(--main-bg) !important;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 25px;
+    padding-left: 10px;
+}
+
+.btn-warning {
+    background-color: var(--btn-color) !important;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+
+.banner {
+    position: relative;
+    height: 100vh;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        357deg,
+        rgba(255, 255, 255, 1) 15%,
+        rgba(255, 255, 255, 0.11) 50%
+    );
+}
